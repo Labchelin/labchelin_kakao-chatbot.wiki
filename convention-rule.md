@@ -12,3 +12,6 @@ refactor : 기능의 변화가 아닌 코드 리팩터링 ex) 변수 이름 변�
 test : 테스트 코드 추가/수정
 release : 버전 릴리즈
 ```
+
+# PR convention
+
